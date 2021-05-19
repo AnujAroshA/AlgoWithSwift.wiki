@@ -1,5 +1,6 @@
-Welcome to the AlgoWithSwift wiki!
-
 # Bubble Sort
 
-This is a test page
+Complexity :
+
+Already sorted : O(n)
+Other : O(n to the power 2)
